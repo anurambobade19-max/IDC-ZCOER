@@ -1,0 +1,42 @@
+{
+  "certificates": [
+    {
+      "id": "IDC-ZCOER-2026-101",
+      "name": "Anushka Bobade",
+      "department": "AI & Data Science (S.Y.)",
+      "event": "Build Your First AI Agent Workshop",
+      "role": "Core Technical Team & Participant",
+      "date": "November 28, 2026"
+    }
+  ],
+  "applications": [
+    {
+      "id": 1796540418385,
+      "fullName": "Anushka Bobade",
+      "email": "anurambobade19@gmail.com",
+      "zcoerId": "125UAD1113",
+      "department": "AI & Data Science",
+      "year": "Second Year (SE)",
+      "submittedAt": "2026-12-06T07:00:18.385Z"
+    },
+    {
+      "id": 1796540594597,
+      "fullName": "Anushka Bobade",
+      "email": "anurambobade19@gmail.com",
+      "zcoerId": "125UAD1113",
+      "department": "AI & Data Science",
+      "year": "Second Year (SE)",
+      "submittedAt": "2026-12-06T07:03:14.597Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": 1796540439279,
+      "name": "Anushka Bobade",
+      "email": "anurambobade19@gmail.com",
+      "subject": "Workshop collboaration",
+      "message": "sdxrcfgvbhsjdfvb",
+      "createdAt": "2026-12-06T07:00:39.279Z"
+    }
+  ]
+}
