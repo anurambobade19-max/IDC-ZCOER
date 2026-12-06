@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Data Club | Zeal College of Engineering & Research (ZCOER)</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar" id="top-banner">
+        <span class="pill-new">✦ NEW</span>
+        <span id="announcement-text"><strong>IDC ZCOER Chapter Is Live!</strong> Join AI workshops, Datathons, and collaborative project sprints at Zeal College of Engineering & Research.</span>
+        <a href="#contact">Apply Now →</a>
+        <button class="close-banner" type="button" onclick="document.getElementById('top-banner').style.display='none'">✕</button>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <header class="navbar">
+        <a href="#" class="brand">
+            <div class="brand-icon">IDC</div>
+            <div class="brand-text">
+                <div class="brand-top">IDC <span class="campus-tag">ZCOER</span></div>
+                <div class="brand-sub">INDIAN DATA CLUB</div>
+            </div>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#about">ABOUT</a>
+            <a href="#what-we-do">WHAT WE DO</a>
+            <a href="#team">TEAM</a>
+            <a href="#events">EVENTS</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact" class="nav-pill-outline">CONTACT</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="btn-dark-pill" type="button" id="owner-btn" onclick="handleOwnerButton()">🔒 OWNER ACCESS</button>
+            <button class="btn-dark-pill" type="button" onclick="openRecordsModal()"><span class="dot-indicator"></span> DB RECORDS</button>
+            <a href="#contact" class="btn-lime" onclick="openJoinModal(event)">JOIN IDC ↗</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-grid-bg"></div>
+        <div class="hero-grid">
+            <div class="hero-left">
+                <div class="hero-pills">
+                    <span class="meta-pill"><span class="dot-lime"></span> ZEAL COLLEGE OF ENGINEERING & RESEARCH • DATA & AI COMMUNITY</span>
+                    <a href="#events" class="meta-pill link-pill">⚡ WORKSHOPS & HACKATHONS ›</a>
+                </div>
+
+                <p class="eyebrow">IDC • PUNE CHAPTER</p>
+                <h1>INDIAN DATA <span class="text-gradient">CLUB</span></h1>
+                <h2 class="hero-subtitle" id="hero-subtitle">ZEAL COLLEGE OF ENGINEERING & RESEARCH STUDENT CHAPTER</h2>
+
+                <blockquote class="hero-quote" id="hero-quote">
+                    “Built by Data Folks, For the Data Folks.”
+                </blockquote>
+
+                <p class="hero-desc" id="hero-desc">
+                    A student-led technical community at ZCOER Narhe, Pune dedicated to exploring Data Science, Artificial Intelligence, and emerging technologies through hands-on workshops, peer collaboration, and real-world engineering projects.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#about" class="btn-lime-lg">Explore IDC →</a>
+                    <a href="#contact" class="btn-navy-lg" onclick="openJoinModal(event)">✦ Join Chapter</a>
+                    <a href="#team" class="btn-navy-lg">👥 Meet the Team</a>
+                </div>
+            </div>
+
+            <!-- Right Showcase Card -->
+            <div class="hero-right">
+                <div class="chapter-card">
+                    <span class="chapter-pill"><span class="dot-lime"></span> OFFICIAL STUDENT CHAPTER</span>
+                    <div class="chapter-logo-box">
+                        <div class="big-idc-mark">IDC</div>
+                        <div class="college-emblem">
+                            <span class="college-name">ZEAL COLLEGE</span>
+                            <span class="college-sub">OF ENGINEERING & RESEARCH</span>
+                        </div>
+                    </div>
+                    <div class="chapter-footer">
+                        <strong>ZEAL COLLEGE OF ENGINEERING & RESEARCH</strong>
+                        <span id="campus-address">Narhe, Pune • Maharashtra, India</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Manifesto & Impact Ribbon -->
+    <section class="manifesto-ribbon">
+        <div class="manifesto-inner">
+            <p class="section-eyebrow">EXPLORE WHAT YOU CAN DO WITH IDC ZCOER</p>
+
+            <div class="kinetic-row" id="kinetic-words">
+                <span class="k-word" data-desc="Master Python, SQL, Machine Learning, and Generative AI through structured peer bootcamps.">LEARN</span>
+                <span class="k-dot">•</span>
+                <span class="k-word" data-desc="Turn raw, messy datasets into actionable visual insights and predictive models.">ANALYZE</span>
+                <span class="k-dot">•</span>
+                <span class="k-word active" data-desc="Ship full-stack AI applications, RAG pipelines, and open-source tools in collaborative teams.">BUILD</span>
+                <span class="k-dot">•</span>
+                <span class="k-word" data-desc="Network with ZCOER innovators, faculty mentors, and Pune's broader Data & AI ecosystem.">CONNECT</span>
+                <span class="k-dot">•</span>
+                <span class="k-word" data-desc="Build a standout engineering portfolio, win hackathons, and lead campus tech initiatives.">GROW</span>
+            </div>
+
+            <p class="kinetic-description" id="kinetic-desc">
+                Ship full-stack AI applications, RAG pipelines, and open-source tools in collaborative teams.
+            </p>
+
+            <div class="stats-strip">
+                <div class="stat-item">
+                    <strong>6</strong>
+                    <span>Core Tech Tracks</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <strong>100%</strong>
+                    <span>Hands-On Building</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <strong>ZCOER</strong>
+                    <span>Narhe, Pune Campus</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <strong>Open</strong>
+                    <span>To All Branches</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="center-header">
+            <span class="section-pill">ABOUT IDC ZCOER</span>
+            <h2>Indian Data Club at <span class="text-lime">ZCOER</span></h2>
+            <p class="lead-text">
+                Indian Data Club (IDC) at Zeal College of Engineering and Research is a student community focused on Data Science, Artificial Intelligence, and emerging software ecosystems.
+            </p>
+            <p class="sub-lead">
+                The chapter brings together curious learners, builders, and problem-solvers from Narhe, Pune to learn collaboratively, build practical AI applications, and grow together.
+            </p>
+        </div>
+
+        <div class="purpose-banner">
+            <span class="purpose-label">CLUB PURPOSE</span>
+            <p id="club-purpose">“Bridging the gap between classroom engineering theory and real-world industry exposure by creating opportunities for ZCOER students to build with Data and AI together.”</p>
+        </div>
+
+        <div class="grid-2 mission-grid">
+            <div class="navy-card">
+                <div class="icon-box">◎</div>
+                <h3>OUR MISSION</h3>
+                <p id="mission-text">To cultivate an active student community at ZCOER where learners develop practical Data & AI engineering skills, collaborate across departments, and apply their knowledge through live projects and hackathons.</p>
+            </div>
+            <div class="navy-card">
+                <div class="icon-box purple-icon">🧭</div>
+                <h3>OUR VISION</h3>
+                <p id="vision-text">To establish a premier Data & AI student ecosystem in Pune that encourages continuous peer learning, open-source innovation, and meaningful connections with industry practitioners.</p>
+            </div>
+        </div>
+
+        <div class="core-values-bar">
+            <span class="values-title">CORE VALUES</span>
+            <div class="values-pills">
+                <span>LEARNING</span>
+                <span>COLLABORATION</span>
+                <span>CURIOSITY</span>
+                <span>INCLUSIVITY</span>
+                <span>INNOVATION</span>
+                <span>COMMUNITY</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Join IDC -->
+    <section class="section">
+        <div class="center-header">
+            <span class="section-pill">✦ COMMUNITY OPPORTUNITIES</span>
+            <h2>WHY JOIN <span class="text-lime">IDC?</span></h2>
+            <p class="sub-lead">Four fundamental pillars that define our ZCOER student community experience.</p>
+        </div>
+
+        <div class="grid-4">
+            <div class="navy-card pillar-card">
+                <div class="icon-box">📖</div>
+                <h3>LEARN</h3>
+                <p>Develop practical understanding of Python, Data Analytics, Machine Learning, and Generative AI.</p>
+            </div>
+            <div class="navy-card pillar-card">
+                <div class="icon-box">⚙️</div>
+                <h3>BUILD</h3>
+                <p>Apply classroom concepts through capstone projects, Kaggle sprints, and hands-on coding labs.</p>
+            </div>
+            <div class="navy-card pillar-card">
+                <div class="icon-box">👥</div>
+                <h3>CONNECT</h3>
+                <p>Meet fellow developers, faculty mentors, and data engineers across Pune's tech ecosystem.</p>
+            </div>
+            <div class="navy-card pillar-card highlight-border">
+                <div class="icon-box">📈</div>
+                <h3>GROW</h3>
+                <p>Build leadership, technical confidence, and a verified project portfolio before graduation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do -->
+    <section id="what-we-do" class="section">
+        <div class="center-header">
+            <span class="section-pill">INITIATIVES & TRACKS</span>
+            <h2>WHAT WE <span class="text-lime">DO</span></h2>
+            <p class="sub-lead">Key areas of activity and community initiatives at IDC ZCOER.</p>
+        </div>
+
+        <div class="grid-3">
+            <div class="navy-card">
+                <div class="icon-box">🗄️</div>
+                <h3>DATA & AI LEARNING</h3>
+                <p>Explore concepts, tools, and practical pipelines across Data Analytics, Deep Learning, and LLMs.</p>
+            </div>
+            <div class="navy-card">
+                <div class="icon-box purple-icon">🖥️</div>
+                <h3>WORKSHOPS & SESSIONS</h3>
+                <p>Participate in hands-on coding bootcamps and peer-led technical knowledge-sharing sessions.</p>
+            </div>
+            <div class="navy-card">
+                <div class="icon-box">🏆</div>
+                <h3>CHALLENGES & HACKATHONS</h3>
+                <p>Apply your skills to real-world datasets, Datathons, and national hackathon team sprints.</p>
+            </div>
+            <div class="navy-card">
+                <div class="icon-box blue-icon">&lt;/&gt;</div>
+                <h3>PROJECT COLLABORATION</h3>
+                <p>Work with fellow ZCOER students on open-source repositories and AI prototypes that solve campus and local problems.</p>
+            </div>
+            <div class="navy-card">
+                <div class="icon-box purple-icon">🔗</div>
+                <h3>INDUSTRY & COMMUNITY INTERACTIONS</h3>
+                <p>Connect with Pune's wider Data & AI community through guest talks, tech meetups, and alumni panels.</p>
+            </div>
+            <div class="navy-card">
+                <div class="icon-box">🚀</div>
+                <h3>CAREER & PORTFOLIO PREP</h3>
+                <p>Collaborate on GitHub open-source builds, resume reviews, and technical interview preparation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Physics Dot Repulsion Card -->
+    <section class="section">
+        <div class="center-header">
+            <span class="section-pill">INTERACTIVE EXPERIENCE</span>
+            <h2>Move Your Cursor Across the Card</h2>
+            <p class="sub-lead">Interactive physics-based dot repulsion card exploring emerging UI patterns.</p>
+        </div>
+
+        <div class="interactive-card-wrapper" id="physics-card">
+            <canvas id="dot-canvas"></canvas>
+            <div class="interactive-overlay">
+                <div class="overlay-top">
+                    <strong>ZEAL COLLEGE OF ENGINEERING & RESEARCH</strong>
+                    <span class="text-lime">Student Chapter</span>
+                </div>
+                <div class="overlay-center">
+                    <h3>Indian Data Club</h3>
+                    <p>Building intelligent applications & exploring emerging technology at Zeal College of Engineering & Research, Pune.</p>
+                    <div class="overlay-buttons">
+                        <button class="btn-lime" type="button" onclick="openJoinModal(event)">APPLY TO JOIN</button>
+                        <a href="#events" class="btn-dark-pill">EXPLORE IDC</a>
+                    </div>
+                </div>
+                <div class="overlay-bottom">
+                    <em>Built by Data Folks, For the Data Folks.</em>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+        <div class="center-header">
+            <span class="section-pill">EXECUTIVE COMMITTEE & DOMAIN LEADS</span>
+            <h2>Meet the Minds Behind <span class="text-lime">IDC</span></h2>
+            <p class="sub-lead">Our faculty coordinators, executive officers, webmaster, and domain leads driving data innovation across Zeal College of Engineering & Research.</p>
+        </div>
+
+        <div class="role-group-label">FACULTY ADVISOR & COORDINATORS</div>
+        <div class="grid-2 team-grid" id="faculty-grid"></div>
+
+        <div class="role-group-label" style="margin-top: 3.5rem;">EXECUTIVE BOARD • ZCOER CHAPTER</div>
+        <div class="grid-3 team-grid" id="exec-grid"></div>
+
+        <div class="role-group-label" style="margin-top: 3.5rem;">DIGITAL ARCHITECTURE & TOPOLOGY</div>
+        <h3 class="sub-section-heading">WEBMASTER & <span class="text-lime">WEB TEAM</span></h3>
+        <p class="sub-lead" style="text-align:left; margin-bottom:1.5rem;">IDC ZCOER digital ecosystem. Click any card to inspect with interactive 3D card flip.</p>
+
+        <div class="web-ecosystem-layout">
+            <div id="webmaster-slot"></div>
+
+            <div class="standby-panel">
+                <div class="avatar-stack">
+                    <span>AB</span><span>RW</span><span>KS</span><span>VG</span><span>PK</span><span>+3</span>
+                </div>
+                <span class="meta-pill"><span class="dot-lime"></span> Core Tech & Web Engineers Connected</span>
+                <h4>Web & Technical Team on Standby</h4>
+                <p>Click below to expand and inspect the ZCOER technical & web engineering squad.</p>
+                <button class="btn-dark-pill" type="button" id="toggle-web-team-btn" onclick="toggleWebTeam()">⚡ Expand Web Team (3)</button>
+            </div>
+        </div>
+
+        <div class="grid-3 team-grid hidden" id="web-team-expanded" style="margin-top: 1.5rem;"></div>
+    </section>
+
+    <!-- Events Section (Dynamically Rendered from SQLite) -->
+    <section id="events" class="section">
+        <div class="center-header">
+            <span class="section-pill">WORKSHOPS & HACKATHONS</span>
+            <h2>Upcoming & Recent <span class="text-lime">Events</span></h2>
+            <p class="sub-lead">Hands-on learning sessions hosted at ZCOER Narhe Campus.</p>
+        </div>
+
+        <div class="grid-3" id="events-grid"></div>
+    </section>
+
+    <!-- OWNER-ONLY EDIT STUDIO (Hidden Unless Authenticated as Owner) -->
+    <section id="owner-studio" class="section hidden">
+        <div class="owner-studio-box">
+            <div class="owner-studio-header">
+                <div>
+                    <span class="section-pill">OWNER MODE ACTIVE • RESTRICTED ACCESS</span>
+                    <h2 style="margin-top:0.6rem;">Owner Control Studio</h2>
+                    <p class="sub-lead">Only the authenticated club owner can add/edit upcoming events or modify club details.</p>
+                </div>
+                <button class="btn-dark-pill" type="button" onclick="logoutOwner()">Lock Owner Mode</button>
+            </div>
+
+            <!-- 1. Add / Edit Upcoming or Past Events -->
+            <div class="studio-block">
+                <h3>Manage Upcoming & Club Events</h3>
+                <form id="event-editor-form" class="studio-form-grid">
+                    <input type="hidden" id="edit-event-id">
+                    <select id="event-status" required>
+                        <option value="UPCOMING">UPCOMING</option>
+                        <option value="COMPLETED">COMPLETED</option>
+                    </select>
+                    <input type="text" id="event-title" placeholder="Event Title (e.g., ZCOER ML Sprint)" required>
+                    <input type="text" id="event-venue" placeholder="Date & Venue (e.g., Dec 28, 2026 • Lab 2, ZCOER)" required>
+                    <input type="text" id="event-desc" placeholder="Short Event Description *" required>
+                    <div class="studio-btn-row">
+                        <button type="submit" class="btn-lime" id="save-event-btn">+ Add Event</button>
+                        <button type="button" class="btn-dark-pill hidden" id="cancel-edit-event-btn" onclick="resetEventForm()">Cancel Edit</button>
+                    </div>
+                </form>
+                <p id="event-admin-msg" class="form-msg"></p>
+                <div id="owner-events-list" class="owner-events-list"></div>
+            </div>
+
+            <!-- 2. Edit All Club & Website Details -->
+            <div class="studio-block" style="margin-top: 2rem;">
+                <h3>Edit All Club & Portal Details</h3>
+                <form id="details-editor-form">
+                    <label class="field-label">Top Announcement Bar Text</label>
+                    <input type="text" id="cfg-announcement" required>
+
+                    <label class="field-label">Hero Subtitle</label>
+                    <input type="text" id="cfg-hero-subtitle" required>
+
+                    <label class="field-label">Hero Quote</label>
+                    <input type="text" id="cfg-hero-quote" required>
+
+                    <label class="field-label">Hero Description</label>
+                    <textarea id="cfg-hero-desc" rows="2" required></textarea>
+
+                    <label class="field-label">Club Purpose Banner</label>
+                    <textarea id="cfg-club-purpose" rows="2" required></textarea>
+
+                    <label class="field-label">Our Mission</label>
+                    <textarea id="cfg-mission" rows="2" required></textarea>
+
+                    <label class="field-label">Our Vision</label>
+                    <textarea id="cfg-vision" rows="2" required></textarea>
+
+                    <label class="field-label">Campus Location Line</label>
+                    <input type="text" id="cfg-campus" required>
+
+                    <button type="submit" class="btn-lime">Save All Club Details</button>
+                    <p id="details-admin-msg" class="form-msg"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+        <div class="center-header">
+            <span class="section-pill">FREQUENTLY ASKED QUESTIONS</span>
+            <h2>Got Questions About <span class="text-lime">IDC ZCOER?</span></h2>
+            <p class="sub-lead">Everything you need to know about joining, events, and community activities.</p>
+        </div>
+
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" type="button">What is Indian Data Club (IDC) at ZCOER? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>Indian Data Club (IDC) at Zeal College of Engineering & Research is the official campus student chapter dedicated to Data Science, Artificial Intelligence, Analytics, and peer-driven project building.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" type="button">Who can join IDC ZCOER? Do I need prior coding experience? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>Any undergraduate or postgraduate student from any branch at Zeal College of Engineering & Research (FE, SE, TE, BE) can join. No prior AI experience is required—we start from fundamentals and build up to advanced projects.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" type="button">How do I stay updated on workshops and hackathons? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>Submit the Join IDC ZCOER Chapter form below to get announcements on upcoming coding bootcamps, Datathons, and team project sprints at ZCOER Narhe.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" type="button">Is there any membership fee to join the community? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>General community membership and peer study sessions at IDC ZCOER are free for all ZCOER students. Specific specialized bootcamps or hackathons are announced well in advance on our portal.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" type="button">How can I apply for Core Team or Domain Lead roles? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>Core team recruitment drives happen at the start of each academic semester. Active contributors in workshops, GitHub repositories, and campus hackathons receive priority consideration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join & Contact Forms (Saved to SQLite Database) -->
+    <section id="contact" class="section">
+        <div class="center-header">
+            <span class="section-pill">GET INVOLVED</span>
+            <h2>Connect With <span class="text-lime">IDC ZCOER</span></h2>
+            <p class="sub-lead">Apply for chapter membership or send a direct inquiry to our executive committee.</p>
+        </div>
+
+        <div class="grid-2">
+            <!-- Join Club Form -->
+            <div class="navy-card">
+                <span class="section-pill">STUDENT MEMBERSHIP • SQLITE DB</span>
+                <h3 style="margin-top:0.8rem;">Join IDC ZCOER Chapter</h3>
+                <p style="margin-bottom:1.2rem;">Your member & contact details are stored directly in the IDC ZCOER database.</p>
+                <form id="join-form" autocomplete="off">
+                    <input type="text" id="join-name" placeholder="Full Name *" required>
+                    <input type="email" id="join-email" placeholder="College / Personal Email *" required>
+                    <input type="tel" id="join-phone" placeholder="Contact / WhatsApp Number">
+                    <input type="text" id="join-zcoer-id" placeholder="ZCOER ZPRN / Roll Number (Optional)">
+                    <select id="join-dept" required>
+                        <option value="">Select Department *</option>
+                        <option value="AI & Data Science">AI & Data Science</option>
+                        <option value="Computer Engineering">Computer Engineering</option>
+                        <option value="Information Technology">Information Technology</option>
+                        <option value="E&TC Engineering">E&TC Engineering</option>
+                        <option value="Robotics & Automation">Robotics & Automation</option>
+                        <option value="Other">Other Branch</option>
+                    </select>
+                    <select id="join-year" required>
+                        <option value="">Select Academic Year *</option>
+                        <option value="First Year (FE)">First Year (FE)</option>
+                        <option value="Second Year (SE)">Second Year (SE)</option>
+                        <option value="Third Year (TE)">Third Year (TE)</option>
+                        <option value="Final Year (BE)">Final Year (BE)</option>
+                    </select>
+                    <button type="submit" class="btn-lime full-width">Save Membership to Database</button>
+                    <p id="join-status" class="form-msg"></p>
+                </form>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="navy-card">
+                <span class="section-pill">CONTACT DETAILS • SQLITE DB</span>
+                <h3 style="margin-top:0.8rem;">Contact IDC ZCOER</h3>
+                <p style="margin-bottom:1.2rem;">Submit your contact info and inquiry—all records are logged in the database.</p>
+                <form id="contact-form" autocomplete="off">
+                    <input type="text" id="contact-name" placeholder="Your Name *" required>
+                    <input type="email" id="contact-email" placeholder="Your Email *" required>
+                    <input type="tel" id="contact-phone" placeholder="Your Phone / Contact Number">
+                    <input type="text" id="contact-subject" placeholder="Subject (e.g., Workshop Collaboration) *" required>
+                    <textarea id="contact-message" rows="4" placeholder="Write your message... *" required></textarea>
+                    <button type="submit" class="btn-navy-lg full-width">Save Contact & Message</button>
+                    <p id="contact-status" class="form-msg"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Owner Login Modal -->
+    <div class="modal-backdrop hidden" id="owner-login-modal">
+        <div class="modal-box" style="max-width: 440px;">
+            <div class="modal-header">
+                <div>
+                    <span class="section-pill">OWNER AUTHENTICATION</span>
+                    <h3 style="margin-top:0.5rem;">Enter Owner Passkey</h3>
+                </div>
+                <button class="close-modal-btn" type="button" onclick="closeOwnerLoginModal()">✕</button>
+            </div>
+            <p class="sub-lead">Only the club owner can edit events, update site details, or view database records.</p>
+            <form id="owner-login-form">
+                <input type="password" id="owner-pin-input" placeholder="Enter Owner Passkey (Default: ZCOER2026)" required>
+                <button type="submit" class="btn-lime full-width">Unlock Owner Controls</button>
+                <p id="owner-login-msg" class="form-msg"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Database Records Modal -->
+    <div class="modal-backdrop hidden" id="records-modal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <div>
+                    <span class="section-pill">SQLITE DATABASE RECORDS</span>
+                    <h3 style="margin-top:0.5rem;">IDC ZCOER Members & Contacts</h3>
+                </div>
+                <button class="close-modal-btn" type="button" onclick="closeRecordsModal()">✕</button>
+            </div>
+
+            <div class="modal-tabs">
+                <button class="tab-btn active" type="button" id="tab-members" onclick="switchTab('members')">Joined Members (<span id="count-members">0</span>)</button>
+                <button class="tab-btn" type="button" id="tab-contacts" onclick="switchTab('contacts')">Contact Details (<span id="count-contacts">0</span>)</button>
+            </div>
+
+            <div id="records-content" class="records-scroll"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <!-- Brand & Chapter Summary -->
+                <div class="footer-brand-col">
+                    <a href="#" class="brand">
+                        <div class="brand-icon">IDC</div>
+                        <div class="brand-text">
+                            <div class="brand-top">IDC <span class="campus-tag">ZCOER</span></div>
+                            <div class="brand-sub">INDIAN DATA CLUB</div>
+                        </div>
+                    </a>
+                    <p class="footer-tagline">
+                        “Built by Data Folks, For the Data Folks.”
+                    </p>
+                    <p class="footer-about">
+                        Student-led Data Science & Artificial Intelligence chapter at Zeal College of Engineering & Research, Narhe, Pune.
+                    </p>
+                </div>
+
+                <!-- Quick Navigation -->
+                <div class="footer-col">
+                    <h4>EXPLORE</h4>
+                    <ul>
+                        <li><a href="#about">About Chapter</a></li>
+                        <li><a href="#what-we-do">What We Do</a></li>
+                        <li><a href="#team">Executive Team</a></li>
+                        <li><a href="#events">Events & Bootcamps</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Focus Areas -->
+                <div class="footer-col">
+                    <h4>FOCUS TRACKS</h4>
+                    <ul>
+                        <li><a href="#what-we-do">Data Analytics & SQL</a></li>
+                        <li><a href="#what-we-do">Machine Learning & AI</a></li>
+                        <li><a href="#what-we-do">Hackathons & Datathons</a></li>
+                        <li><a href="#what-we-do">Open-Source Projects</a></li>
+                    </ul>
+                </div>
+
+                <!-- Campus & Membership -->
+                <div class="footer-col">
+                    <h4>CAMPUS & JOIN</h4>
+                    <p class="footer-info">
+                        <strong>Zeal College of Engineering & Research</strong><br>
+                        Narhe, Pune, Maharashtra, India
+                    </p>
+                    <div class="footer-cta-row">
+                        <a href="#contact" class="btn-lime" onclick="openJoinModal(event)">Join IDC ↗</a>
+                        <button type="button" class="btn-dark-pill" onclick="handleOwnerButton()">🔒 Owner</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Indian Data Club — ZCOER Chapter. All rights reserved.</span>
+                <span>Zeal College of Engineering & Research • Pune</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
